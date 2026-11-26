@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08080C">
+  <title>D.Studio — сайты, которые работают на вас</title>
+  <meta name="description" content="D.Studio — веб-студия Данилы. 60+ услуг: от сайта-визитки за 3 000 ₽ до корпоративного портала. Прозрачные цены, сроки и поддержка после запуска.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="D.Studio — сайты, которые работают на вас">
+  <meta property="og:description" content="60+ услуг веб-разработки с честными ценами. Стартовые сайты, бизнес-сайты и корпоративные платформы под ключ.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308080C'/%3E%3Crect x='7' y='7' width='18' height='18' rx='5' transform='rotate(45 16 16)' fill='none' stroke='%23D4AF37' stroke-width='1'/%3E%3Cpath d='M12 10h3.4a6 6 0 0 1 0 12H12z' fill='none' stroke='%23E8CE84' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- SVG-спрайт: градиенты и минималистичные иконки -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="goldGrad" x1="4" y1="3" x2="44" y2="45" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#FFF5D2"/>
+        <stop offset="0.45" stop-color="#D4AF37"/>
+        <stop offset="1" stop-color="#8C6C1C"/>
+      </linearGradient>
+      <linearGradient id="goldSoft" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#F6E3A8"/>
+        <stop offset="1" stop-color="#D4AF37"/>
+      </linearGradient>
+      <radialGradient id="goldGlow" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0" stop-color="#D4AF37" stop-opacity="0.32"/>
+        <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+
+    <symbol id="i-window" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18"/><path d="M6.5 6.6h.01M9.5 6.6h.01"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 3c3.4 1.6 5.8 5 5.8 9l-2.8 2.8H9L6.2 12c0-4 2.4-7.4 5.8-9Z"/><circle cx="12" cy="9" r="1.5"/><path d="M9 15l-1.6 4.6 4-1.9M15 15l1.6 4.6-4-1.9"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 5.2a3.2 3.2 0 0 1 0 5.6"/><path d="M17.5 14.2a6.5 6.5 0 0 1 4 5.8"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M20 18v3H6.5"/><path d="M8 7h8"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3.5c0 5.4-7.5 10-7.5 10Z"/></symbol>
+    <symbol id="i-scales" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M4 9h16"/><path d="M4 9l-2.5 5h5z"/><path d="M20 9l-2.5 5h5z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01M9 15h.01M15 15h.01"/><path d="M10 21v-3h4v3"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3.5l1.8 5.2 5.2 1.8-5.2 1.8L12 17.5l-1.8-5.2L5 10.5l5.2-1.8z"/><path d="M18.5 16.5l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.3 0 2-.8 2-1.8 0-1.4-1.2-1.7-1.2-2.9 0-.9.7-1.6 1.7-1.6h1.3a4.7 4.7 0 0 0 4.7-4.7C20.5 6.2 16.7 3.5 12 3.5Z"/><circle cx="8" cy="8" r=".9"/><circle cx="7" cy="12.5" r=".9"/><circle cx="10" cy="16" r=".9"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 8h12v6.5a4.5 4.5 0 0 1-4.5 4.5H8.5A4.5 4.5 0 0 1 4 14.5z"/><path d="M16 9.5h1.8a2.8 2.8 0 0 1 0 5.6H16"/><path d="M7 4.5c0 .8.8 1 .8 1.8M10.5 4.5c0 .8.8 1 .8 1.8"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 4 8Z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-5-8 8"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 4 9 4 16c0 2 1 4 1 4s5-1 8-4c3-3 4-7 7-12Z"/><path d="M4 20C7 15 10 12 15 9"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.2 5.2l2.1 2.1M16.7 16.7l2.1 2.1M18.8 5.2l-2.1 2.1M7.3 16.7l-2.1 2.1"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 3.5c3.2 3.5 6 6.9 6 10.3a6 6 0 0 1-12 0c0-3.4 2.8-6.8 6-10.3Z"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2.5 7.5h11v9h-11z"/><path d="M13.5 10.5h3.8l3.2 3.2v2.8h-7z"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17" cy="18.5" r="1.8"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="4"/><path d="M5 12.5V20h14v-7.5"/><path d="M12 8.5V20"/><path d="M12 8.5C10 8.5 7.5 8 7.5 6a2 2 0 0 1 4 0c0 2 .5 2.5.5 2.5ZM12 8.5c2 0 4.5-.5 4.5-2.5a2 2 0 0 0-4 0c0 2-.5 2.5-.5 2.5Z"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8"/><path d="M8.5 14.5a4.2 4.2 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></symbol>
+    <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6.5 8.5v7M3.5 10v4M17.5 8.5v7M20.5 10v4M6.5 12h11"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17"/><path d="M8 3v4M16 3v4"/><path d="M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></symbol>
+    <symbol id="i-sitemap" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2.5" y="16" width="6" height="5" rx="1"/><rect x="15.5" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5.5 16v-2h13v2M12 12v2"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="19.5" r="1.5"/><circle cx="18" cy="19.5" r="1.5"/><path d="M2.5 3.5h2.2l2.6 11.2h11.1l2.1-8H6.3"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/><path d="M6 14.5h4"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M3 13.5 5.5 4h13L21 13.5v5A1.5 1.5 0 0 1 19.5 20h-15A1.5 1.5 0 0 1 3 18.5z"/><path d="M3 13.5h5l1.5 2.5h5l1.5-2.5h5"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3v-5"/><path d="M21.5 9v5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><path d="M12 15v2"/></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M7.5 7.5h9"/><path d="M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8"/><path d="M3.4 12h17.2"/><path d="M12 3.2c2.4 2.4 3.6 5.4 3.6 8.8S14.4 18.4 12 20.8C9.6 18.4 8.4 15.4 8.4 12S9.6 5.6 12 3.2Z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 12h3M11 12h9M4 17h8M16 17h4"/><circle cx="16" cy="7" r="1.8"/><circle cx="9" cy="12" r="1.8"/><circle cx="14" cy="17" r="1.8"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-13.7-5.2L3 9"/><path d="M3 4v5h5"/><path d="M4 13a8 8 0 0 0 13.7 5.2L21 15"/><path d="M21 20v-5h-5"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="2"/><rect x="17" y="14" width="4" height="6" rx="2"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+    <symbol id="i-move" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9V20h16V9"/><path d="M2.5 9 5 4h14l2.5 5"/><path d="M2.5 9a3 3 0 0 0 5.5 1.5A3 3 0 0 0 13.5 10.5 3 3 0 0 0 18 12a3 3 0 0 0 3.5-3"/><path d="M9.5 20v-5h5v5"/></symbol>
+    <symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="9" r="2.5"/><path d="M12 6.5C12 4 10 2.5 8.5 3.5S7 7 9.5 8M12 6.5C12 4 14 2.5 15.5 3.5S17 7 14.5 8M9.5 8C7 7 4.5 8.5 5.5 10.5S9 12 10 9.5M14.5 8c2.5-1 5 .5 4 2.5S15 12 14 9.5"/><path d="M12 11.5V21"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21s8-3.5 8-9.5V5.5L12 2.5 4 5.5v6C4 17.5 12 21 12 21Z"/><path d="M8.5 11.5l2.5 2.5 4.5-4.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 5.5v-1a2 2 0 0 0-2-2H5.5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h1"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21.5 2.5 10.5 13.5"/><path d="M21.5 2.5 14.5 21l-4-7.5-7.5-4z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-max" viewBox="0 0 24 24"><path d="M5 18V7l7 7 7-7v11"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5"/></symbol>
+  </svg>
+
+  <div class="bg-auras" aria-hidden="true">
+    <span class="aura aura--gold"></span>
+    <span class="aura aura--sapphire"></span>
+    <span class="aura aura--deep"></span>
+    <span class="aura aura--ember"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-tab="home" aria-label="D.Studio — на главную">
+        <svg class="emblem brand__emblem" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="url(#goldGlow)"/>
+          <rect x="8.4" y="8.4" width="31.2" height="31.2" rx="9" transform="rotate(45 24 24)" fill="rgba(22,33,62,0.28)" stroke="url(#goldGrad)" stroke-width="1.1"/>
+          <path d="M18.6 15.4v17.2M18.6 15.4h5a8.6 8.6 0 0 1 0 17.2h-5" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="34.2" cy="34.2" r="1.7" fill="#F1DCA0"/>
+        </svg>
+        <span class="brand__name">D.Studio</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a class="nav__link is-active" href="#home" data-tab="home">Главная</a>
+        <a class="nav__link" href="#services" data-tab="services">Услуги</a>
+        <a class="nav__link" href="#templates" data-tab="templates">Шаблонные работы</a>
+        <a class="nav__link" href="#about" data-tab="about">О нас</a>
+        <a class="nav__link" href="#advantages" data-tab="advantages">Преимущества</a>
+      </nav>
+
+      <button class="burger" type="button" data-burger aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <nav class="mobile-nav__inner" aria-label="Мобильная навигация">
+      <a href="#home" data-tab="home" class="mobile-nav__link">Главная</a>
+      <a href="#services" data-tab="services" class="mobile-nav__link">Услуги</a>
+      <a href="#templates" data-tab="templates" class="mobile-nav__link">Шаблонные работы</a>
+      <a href="#about" data-tab="about" class="mobile-nav__link">О нас</a>
+      <a href="#advantages" data-tab="advantages" class="mobile-nav__link">Преимущества</a>
+      <div class="mobile-nav__contacts">
+        <a href="https://t.me/FAST_CC" target="_blank" rel="noopener noreferrer">Telegram · @FAST_CC</a>
+        <a href="https://wa.me/79241628305" target="_blank" rel="noopener noreferrer">WhatsApp · +7 (924) 162-83-05</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ================= ГЛАВНАЯ ================= -->
+    <section class="view view--active" id="view-home" data-view="home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero__canvas-wrap" aria-hidden="true"><canvas id="hero-canvas"></canvas></div>
+        <div class="hero__content">
+          <div class="hero__emblem-wrap" aria-hidden="true">
+            <span class="hero__halo"></span>
+            <svg class="emblem hero__emblem" viewBox="0 0 48 48">
+              <circle cx="24" cy="24" r="23" fill="url(#goldGlow)"/>
+              <rect x="8.4" y="8.4" width="31.2" height="31.2" rx="9" transform="rotate(45 24 24)" fill="rgba(22,33,62,0.30)" stroke="url(#goldGrad)" stroke-width="1"/>
+              <path d="M18.6 15.4v17.2M18.6 15.4h5a8.6 8.6 0 0 1 0 17.2h-5" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="34.2" cy="34.2" r="1.7" fill="#F1DCA0"/>
+            </svg>
+          </div>
+
+          <p class="hero__eyebrow">Веб-студия полного цикла</p>
+          <h1 class="hero__title" id="home-title" aria-label="D.Studio">
+            <span class="type-wrap" aria-hidden="true"><span class="type" id="brand-typing"></span><span class="caret" aria-hidden="true"></span></span>
+          </h1>
+          <p class="hero__slogan">Создаём сайты,<br>которые работают на вас</p>
+          <p class="hero__lead">От сайта-визитки за 3 000 ₽ до корпоративного портала. Понятная цена, аккуратный дизайн и запуск без сюрпризов.</p>
+
+          <div class="hero__actions">
+            <button class="btn" type="button" data-tab="services">
+              <span>Выбрать услугу</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+            <button class="btn btn--ghost" type="button" data-tab="templates">
+              <span>Смотреть работы</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg>
+            </button>
+          </div>
+
+          <ul class="stats" aria-label="Ключевые цифры">
+            <li class="stat glass reveal" data-delay="1">
+              <span class="stat__num" data-count="60" data-suffix="+">0</span>
+              <span class="stat__label">видов услуг</span>
+            </li>
+            <li class="stat glass reveal" data-delay="2">
+              <span class="stat__num" data-count="5">0</span>
+              <span class="stat__label">концепт-сайтов</span>
+            </li>
+            <li class="stat glass reveal" data-delay="3">
+              <span class="stat__num" data-count="1">0</span>
+              <span class="stat__label">день на старт</span>
+            </li>
+            <li class="stat glass reveal" data-delay="4">
+              <span class="stat__num" data-count="100" data-suffix="%">0</span>
+              <span class="stat__label">адаптивность</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span>Листайте</span>
+          <span class="hero__scroll-line"><i></i></span>
+        </div>
+      </div>
+
+      <section class="section process" aria-labelledby="process-title">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker">Как мы работаем</p>
+            <h2 id="process-title">Четыре шага до запуска</h2>
+            <p class="section-sub">Процесс прозрачен на каждом этапе: вы всегда знаете, что происходит и что будет дальше.</p>
+          </header>
+
+          <ol class="steps">
+            <li class="step glass reveal" data-delay="1">
+              <span class="step__num" aria-hidden="true">01</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-file"/></svg></span>
+              <h3 class="step__title">Бриф и структура</h3>
+              <p class="step__text">Короткий разговор о задаче, нише и целях. Собираю структуру сайта и фиксирую смету — без размытых формулировок.</p>
+            </li>
+            <li class="step glass reveal" data-delay="2">
+              <span class="step__num" aria-hidden="true">02</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-palette"/></svg></span>
+              <h3 class="step__title">Дизайн и прототип</h3>
+              <p class="step__text">Собираю визуальную концепцию под ваш бренд: сетка, типографика, свет и акценты. Согласовываем до вёрстки.</p>
+            </li>
+            <li class="step glass reveal" data-delay="3">
+              <span class="step__num" aria-hidden="true">03</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg></span>
+              <h3 class="step__title">Вёрстка и запуск</h3>
+              <p class="step__text">Чистый адаптивный код, подключение домена, проверка скорости и доступности. Сайт готов к работе на всех экранах.</p>
+            </li>
+            <li class="step glass reveal" data-delay="4">
+              <span class="step__num" aria-hidden="true">04</span>
+              <span class="step__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+              <h3 class="step__title">Поддержка и развитие</h3>
+              <p class="step__text">Месяц технической поддержки после запуска и понятные инструкции по правкам контента своими руками.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section quick" aria-labelledby="quick-title">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker">Быстрый выбор</p>
+            <h2 id="quick-title">С чего начнём?</h2>
+            <p class="section-sub">Четыре формата, которые закрывают большинство задач. Нажмите на карточку — покажу детали и цену.</p>
+          </header>
+
+          <div class="quick-grid">
+            <article class="pick glass reveal" data-delay="1" data-service="s01" role="button" tabindex="0" aria-label="Сайт-визитка, 3 000 ₽ — открыть описание">
+              <span class="pick__icon" aria-hidden="true"><svg class="icon"><use href="#i-window"/></svg></span>
+              <h3 class="pick__title">Сайт-визитка</h3>
+              <p class="pick__text">Одна страница: суть бизнеса, услуги, контакты и заявка.</p>
+              <span class="pick__price">3 000 ₽</span>
+              <span class="pick__cta">Заказать <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </article>
+
+            <article class="pick glass reveal" data-delay="2" data-service="s02" role="button" tabindex="0" aria-label="Быстрый сайт, 6 000 ₽ — открыть описание">
+              <span class="pick__icon" aria-hidden="true"><svg class="icon"><use href="#i-rocket"/></svg></span>
+              <h3 class="pick__title">Быстрый сайт</h3>
+              <p class="pick__text">Запуск за несколько дней на проверенной структуре.</p>
+              <span class="pick__price">6 000 ₽</span>
+              <span class="pick__cta">Заказать <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </article>
+
+            <article class="pick glass reveal" data-delay="3" data-service="g01" role="button" tabindex="0" aria-label="Бизнес-сайт, 20 000 ₽ — открыть описание">
+              <span class="pick__icon" aria-hidden="true"><svg class="icon"><use href="#i-sitemap"/></svg></span>
+              <h3 class="pick__title">Бизнес-сайт</h3>
+              <p class="pick__text">Несколько страниц, каталог услуг, блог и контакты.</p>
+              <span class="pick__price">20 000 ₽</span>
+              <span class="pick__cta">Заказать <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </article>
+
+            <article class="pick glass reveal" data-delay="4" data-service="g02" role="button" tabindex="0" aria-label="Корпоративный сайт, 50 000 ₽ — открыть описание">
+              <span class="pick__icon" aria-hidden="true"><svg class="icon"><use href="#i-building"/></svg></span>
+              <h3 class="pick__title">Корпоративный сайт</h3>
+              <p class="pick__text">Портал с новостями, командой и личными кабинетами.</p>
+              <span class="pick__price">50 000 ₽</span>
+              <span class="pick__cta">Заказать <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </article>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ================= УСЛУГИ ================= -->
+    <section class="view" id="view-services" data-view="services" aria-labelledby="services-title" hidden>
+      <div class="section section--top">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker">Каталог</p>
+            <h2 id="services-title">60+ услуг разработки</h2>
+            <p class="section-sub">От первого сайта до сложных платформ. Ищите по названию или выбирайте раздел — «Старт» или «Рост».</p>
+          </header>
+
+          <div class="toolbar reveal">
+            <div class="search">
+              <svg class="icon search__icon" aria-hidden="true"><use href="#i-target"/></svg>
+              <label class="visually-hidden" for="service-search">Поиск по услугам</label>
+              <input class="search__input" id="service-search" type="search" placeholder="Найти услугу: сайт, магазин, SEO…" autocomplete="off" spellcheck="false">
+              <button class="search__clear" type="button" data-search-clear aria-label="Очистить поиск" hidden>
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-close"/></svg>
+              </button>
+            </div>
+
+            <div class="chips" role="group" aria-label="Разделы услуг">
+              <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">Все <span class="chip__count">60</span></button>
+              <button class="chip" type="button" data-filter="start" aria-pressed="false">Старт <span class="chip__count">30</span></button>
+              <button class="chip" type="button" data-filter="growth" aria-pressed="false">Рост <span class="chip__count">30</span></button>
+            </div>
+          </div>
+
+          <p class="results" id="results" aria-live="polite"></p>
+
+          <div id="service-groups" class="service-groups"></div>
+
+          <div class="empty" id="service-empty" hidden>
+            <svg class="icon empty__icon" aria-hidden="true"><use href="#i-target"/></svg>
+            <p class="empty__title">Ничего не нашлось</p>
+            <p class="empty__text">Попробуйте другое слово — например, «магазин», «сайт» или «SEO».</p>
+            <button class="btn btn--ghost btn--sm" type="button" data-search-clear>Сбросить поиск</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ШАБЛОННЫЕ РАБОТЫ ================= -->
+    <section class="view" id="view-templates" data-view="templates" aria-labelledby="templates-title" hidden>
+      <div class="section section--top">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker">Шаблонные работы</p>
+            <h2 id="templates-title">Пять концепт-сайтов</h2>
+            <p class="section-sub">Разные ниши и разные визуальные языки. Откройте любую работу на весь экран и посмотрите, как это работает.</p>
+          </header>
+          <div class="t-grid" id="template-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= О НАС ================= -->
+    <section class="view" id="view-about" data-view="about" aria-labelledby="about-title" hidden>
+      <div class="section section--top">
+        <div class="container">
+          <header class="section-head reveal">
+            <p class="kicker">О нас</p>
+            <h2 id="about-title">Привет, я Данил</h2>
+            <p class="section-sub">Веб-разработчик и автор D.Studio. Проектирую, рисую и собираю сайты сам — от идеи до запуска.</p>
+          </header>
+
+          <div class="about">
+            <aside class="about__card glass reveal">
+              <div class="about__avatar" aria-hidden="true">
+                <svg class="emblem" viewBox="0 0 48 48">
+                  <circle cx="24" cy="24" r="23" fill="url(#goldGlow)"/>
+                  <rect x="8.4" y="8.4" width="31.2" height="31.2" rx="9" transform="rotate(45 24 24)" fill="rgba(22,33,62,0.28)" stroke="url(#goldGrad)" stroke-width="1.1"/>
+                  <path d="M18.6 15.4v17.2M18.6 15.4h5a8.6 8.6 0 0 1 0 17.2h-5" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="about__name">Данил</h3>
+              <p class="about__role">Веб-разработчик · D.Studio</p>
+              <ul class="about__tags" aria-label="Навыки">
+                <li>Дизайн</li>
+                <li>Вёрстка</li>
+                <li>Frontend</li>
+                <li>Запуск</li>
+              </ul>
+              <a class="about__contact" href="https://t.me/FAST_CC" target="_blank" rel="noopener noreferrer">
+                <svg class="icon icon--sm" aria-hidden="true"><use href="#i-send"/></svg>
+                @FAST_CC
+              </a>
+            </aside>
+
+            <div class="about__body reveal" data-delay="2">
+              <blockquote class="quote">
+                <span class="quote__mark" aria-hidden="true">«</span>
+                <p>Всем привет, очень благодарен, что посетили мой сайт. Меня зовут Данил, я веб-разработчик. Делаю сайты, которые решают задачу, а не просто красиво выглядят.</p>
+              </blockquote>
+              <p>Для меня важны три вещи: понятная цена, аккуратная реализация и срок, который не сдвигается. Вы общаетесь напрямую со мной — без менеджеров, посредников и переписки по кругу.</p>
+              <p>Начинаю с задачи: кому продаём, что важно клиенту, как будет выглядеть путь до заявки. Потом собираю структуру, дизайн и код. В финале вы получаете работающий сайт, доступы и инструкцию по правкам.</p>
+              <div class="about__facts">
+                <div class="fact">
+                  <span class="fact__value">60+</span>
+                  <span class="fact__label">форматов работ</span>
+                </div>
+                <div class="fact">
+                  <span class="fact__value">1 день</span>
+                  <span class="fact__label">ответ и старт</span>
+                </div>
+                <div class="fact">
+                  <span class="fact__value">100%</span>
+                  <span class="fact__label">адаптивность</span>
+                </div>
+              </div>
+              <div class="about__actions">
+                <a class="btn" href="https://t.me/FAST_CC" target="_blank" rel="noopener noreferrer">
+                  <span>Написать в Telegram</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-send"/></svg>
+                </a>
+                <button class="btn btn--ghost" type="button" data-tab="services">
+                  <span>Смотреть услуги</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ПРЕИМУЩЕСТВА ================= -->
+    <section class="view" id="view-advantages" data-view="advantages" aria-labelledby="advantages-title" hidden>
+      <div class="section section--top">
+        <div class="container">
+          <header class="section-head section-head--wide reveal">
+            <p class="kicker">Наши преимущества</p>
+            <h2 id="advantages-title">Мы работаем на качество<br>и гарантируем его</h2>
+            <p class="section-sub">Не отзывы и не обещания в воздухе — обязательства, которые закрепляются в договоре и в процессе работы.</p>
+          </header>
+
+          <div class="bento">
+            <article class="bento__item bento__item--lead glass reveal">
+              <div class="bento__lead-top">
+                <span class="seal" aria-hidden="true">
+                  <svg class="icon"><use href="#i-shield"/></svg>
+                </span>
+                <p class="bento__eyebrow">Гарантия качества</p>
+              </div>
+              <h3 class="bento__title">Качество — это процесс, а не обещание</h3>
+              <p class="bento__text">Каждый этап заканчивается проверкой: структура, дизайн, вёрстка на реальных устройствах, скорость, доступность. Ничего не уходит в работу «на глаз».</p>
+              <ul class="checks">
+                <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"/></svg> Фиксированная смета до старта</li>
+                <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"/></svg> Правки по согласованному списку</li>
+                <li><svg class="icon icon--sm" aria-hidden="true"><use href="#i-check"/></svg> Сайт проверен на телефонах и планшетах</li>
+              </ul>
+            </article>
+
+            <article class="bento__item glass reveal" data-delay="1">
+              <span class="bento__icon" aria-hidden="true"><svg class="icon"><use href="#i-file"/></svg></span>
+              <h3 class="bento__title">Прозрачная смета</h3>
+              <p class="bento__text">Цена называется до начала работы и не меняется по ходу. Все дополнительные задачи обсуждаются отдельно.</p>
+            </article>
+
+            <article class="bento__item glass reveal" data-delay="2">
+              <span class="bento__icon" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg></span>
+              <h3 class="bento__title">Чистый код</h3>
+              <p class="bento__text">Семантичная вёрстка, аккуратные стили, быстрая загрузка. Сайт легко развивать, а не переписывать заново.</p>
+            </article>
+
+            <article class="bento__item glass reveal" data-delay="3">
+              <span class="bento__icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"/></svg></span>
+              <h3 class="bento__title">Безопасность</h3>
+              <p class="bento__text">HTTPS, защита форм от спама, корректные заголовки безопасности и резервные копии после запуска.</p>
+            </article>
+
+            <article class="bento__item glass reveal" data-delay="4">
+              <span class="bento__icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></span>
+              <h3 class="bento__title">Сроки под контролем</h3>
+              <p class="bento__text">План с датами по этапам. Если срок сдвигается по моей вине — сообщаю заранее и предлагаю решение.</p>
+            </article>
+
+            <article class="bento__item glass reveal" data-delay="5">
+              <span class="bento__icon" aria-hidden="true"><svg class="icon"><use href="#i-headphones"/></svg></span>
+              <h3 class="bento__title">Поддержка после запуска</h3>
+              <p class="bento__text">Первый месяц — техническое сопровождение и ответы на вопросы. Не оставляю сайт сразу после сдачи.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand brand--footer" href="#home" data-tab="home" aria-label="D.Studio — на главную">
+        <svg class="emblem brand__emblem" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" fill="url(#goldGlow)"/>
+          <rect x="8.4" y="8.4" width="31.2" height="31.2" rx="9" transform="rotate(45 24 24)" fill="rgba(22,33,62,0.28)" stroke="url(#goldGrad)" stroke-width="1.1"/>
+          <path d="M18.6 15.4v17.2M18.6 15.4h5a8.6 8.6 0 0 1 0 17.2h-5" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="34.2" cy="34.2" r="1.7" fill="#F1DCA0"/>
+        </svg>
+        <span class="brand__name">D.Studio</span>
+      </a>
+      <p class="footer__copy">&copy; 2026 D.Studio</p>
+      <div class="footer__contacts">
+        <a href="https://t.me/FAST_CC" target="_blank" rel="noopener noreferrer" class="footer__contact">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-send"/></svg>
+          @FAST_CC
+        </a>
+        <a href="https://wa.me/79241628305" target="_blank" rel="noopener noreferrer" class="footer__contact">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-phone"/></svg>
+          +7 (924) 162-83-05
+        </a>
+        <a href="tel:+79241628305" class="footer__contact">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-max"/></svg>
+          Max · +7 (924) 162-83-05
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Окно 1/2: заказ -->
+  <div class="overlay" id="order-overlay" hidden>
+    <div class="order glass-strong" role="dialog" aria-modal="true" aria-labelledby="order-title" aria-describedby="order-desc">
+      <button class="icon-btn order__close" type="button" data-close="order" aria-label="Закрыть окно заказа">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <div class="order__content" id="order-content"></div>
+    </div>
+  </div>
+
+  <!-- Полноэкранный просмотр концепта -->
+  <div class="pview" id="pview" role="dialog" aria-modal="true" aria-label="Просмотр концепт-сайта" hidden>
+    <div class="pview__bar">
+      <span class="pview__brand">
+        <svg class="pview__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="8.4" y="8.4" width="31.2" height="31.2" rx="9" transform="rotate(45 24 24)" fill="none" stroke="url(#goldGrad)" stroke-width="1.4"/>
+          <path d="M18.6 15.4v17.2M18.6 15.4h5a8.6 8.6 0 0 1 0 17.2h-5" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        D.Studio · концепт
+      </span>
+      <span class="pview__title" id="pview-title"></span>
+      <div class="pview__actions">
+        <button class="btn btn--sm" type="button" data-preview-order>
+          <span>Хочу такой сайт</span>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-send"/></svg>
+        </button>
+        <button class="icon-btn" type="button" data-close="pview" aria-label="Закрыть просмотр">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="pview__scroll" id="pview-content"></div>
+  </div>
+
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
